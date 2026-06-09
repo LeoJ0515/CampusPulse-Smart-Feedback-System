@@ -2,6 +2,13 @@
 
 A modern campus feedback web application built with PHP and MySQL/SQLite. Features a clean UI with Tailwind CSS, dark mode support, responsive design, optimized performance, and comprehensive user profile management.
 
+[LIVE DEMO
+](https://campuspulse.gamer.gd/)
+
+**Login as Admin**:
+   - Username: `admin`
+   - Password: `admin123`
+
 ## 📁 Project Structure & File Details
 
 ```
